@@ -14,16 +14,15 @@
 ## Phone number
 ![Screenshot_11](https://user-images.githubusercontent.com/122814835/212747838-75a6f9b9-b5a7-4bc0-b1db-62f79d568970.png)
 # Smart Geosearch with nested parameters
-_Умный вложенный поиск по местоположению_
 ![Screenshot_12](https://user-images.githubusercontent.com/122814835/212749626-8bf560bb-7a50-47f7-9f11-b944cd5db22e.png)
 ![Screenshot_13](https://user-images.githubusercontent.com/122814835/212749853-187df2ee-f93e-4935-acf5-1b7bf304a236.png)
 ![Screenshot_14](https://user-images.githubusercontent.com/122814835/212750023-e583d8d2-cab5-4060-b107-4491ff462b76.png)
 ![Screenshot_15](https://user-images.githubusercontent.com/122814835/212750175-65e0a600-e014-4834-babc-38618737490e.png)
-## Выбор страны
+## Country selection
 ![Screenshot_16](https://user-images.githubusercontent.com/122814835/212750753-a78383df-1d1e-420e-8aeb-3548d4aadd96.png)
 ![Screenshot_17](https://user-images.githubusercontent.com/122814835/212751046-0f9d2b24-4eb9-406d-801f-43d2cd9260d0.png)
 ![Screenshot_18](https://user-images.githubusercontent.com/122814835/212751220-9235db8e-94c8-4646-afab-40e7c202c672.png)
-## Выбор области, района области, населенного пункта
+## Area, district of the area, settlement
 ![Screenshot_19](https://user-images.githubusercontent.com/122814835/212751533-04480787-9743-4ba1-a192-43979f7bd690.png)
 ![Screenshot_20](https://user-images.githubusercontent.com/122814835/212751725-94f5f277-a7f8-4ef7-9682-18ae00b6aae9.png)
 ![Screenshot_21](https://user-images.githubusercontent.com/122814835/212751887-ce773625-49d6-4f4a-af9e-0ffcc562d4b8.png)
@@ -41,7 +40,7 @@ _Умный вложенный поиск по местоположению_
 ![Screenshot_33](https://user-images.githubusercontent.com/122814835/212755633-f2651497-e35a-4fc6-9c3c-da597ed6fe92.png)
 ![Screenshot_34](https://user-images.githubusercontent.com/122814835/212755642-d60eee94-96bb-4bf9-83a6-ada683e2c40d.png)
 ![Screenshot_35](https://user-images.githubusercontent.com/122814835/212755650-ffcc3edf-5b4e-4acc-b715-8edd44d69c51.png)
-## Выбор района, улицы, метро
+## District, street, metro selection
 ![Screenshot_36](https://user-images.githubusercontent.com/122814835/212755777-1fc9538c-b414-4732-85b3-53be724e50b5.png)
 ![Screenshot_36](https://user-images.githubusercontent.com/122814835/212756934-4e171bc8-d3b4-4e56-9d3a-be0602c6792d.png)
 ![Screenshot_37](https://user-images.githubusercontent.com/122814835/212756946-a882aeca-8ad6-4fc9-a14a-474718629e66.png)
