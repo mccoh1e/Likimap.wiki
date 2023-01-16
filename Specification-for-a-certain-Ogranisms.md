@@ -22,7 +22,7 @@
 ![Screenshot_16](https://user-images.githubusercontent.com/122814835/212750753-a78383df-1d1e-420e-8aeb-3548d4aadd96.png)
 ![Screenshot_17](https://user-images.githubusercontent.com/122814835/212751046-0f9d2b24-4eb9-406d-801f-43d2cd9260d0.png)
 ![Screenshot_18](https://user-images.githubusercontent.com/122814835/212751220-9235db8e-94c8-4646-afab-40e7c202c672.png)
-## Area, district of the area, settlement
+## Area, district of the area, settlement selection
 ![Screenshot_19](https://user-images.githubusercontent.com/122814835/212751533-04480787-9743-4ba1-a192-43979f7bd690.png)
 ![Screenshot_20](https://user-images.githubusercontent.com/122814835/212751725-94f5f277-a7f8-4ef7-9682-18ae00b6aae9.png)
 ![Screenshot_21](https://user-images.githubusercontent.com/122814835/212751887-ce773625-49d6-4f4a-af9e-0ffcc562d4b8.png)
