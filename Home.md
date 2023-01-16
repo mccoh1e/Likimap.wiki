@@ -35,6 +35,33 @@ _Умный вложенный поиск по местоположению_
 ![Screenshot_27](https://user-images.githubusercontent.com/122814835/212752707-fd7fcd0b-a931-4a7a-b23b-f306b5646336.png)
 ![Screenshot_28](https://user-images.githubusercontent.com/122814835/212752713-8a4784d8-d158-4873-9649-036b02bec065.png)
 ![Screenshot_29](https://user-images.githubusercontent.com/122814835/212752721-ffbfb075-7dd5-4978-a9c0-f021db8f99b3.png)
-
-
+![Screenshot_30](https://user-images.githubusercontent.com/122814835/212755122-70fc4f62-e5c3-4689-8f87-3704cb2b051a.png)
+![Screenshot_31](https://user-images.githubusercontent.com/122814835/212755616-6dfb9c1a-d695-41ae-938b-dc7040d6ad06.png)
+![Screenshot_32](https://user-images.githubusercontent.com/122814835/212755622-839db47a-ca70-47cf-ad7d-1f7f4af9f580.png)
+![Screenshot_33](https://user-images.githubusercontent.com/122814835/212755633-f2651497-e35a-4fc6-9c3c-da597ed6fe92.png)
+![Screenshot_34](https://user-images.githubusercontent.com/122814835/212755642-d60eee94-96bb-4bf9-83a6-ada683e2c40d.png)
+![Screenshot_35](https://user-images.githubusercontent.com/122814835/212755650-ffcc3edf-5b4e-4acc-b715-8edd44d69c51.png)
+## Выбор района, улицы, метро
+![Screenshot_36](https://user-images.githubusercontent.com/122814835/212755777-1fc9538c-b414-4732-85b3-53be724e50b5.png)
+![Screenshot_36](https://user-images.githubusercontent.com/122814835/212756934-4e171bc8-d3b4-4e56-9d3a-be0602c6792d.png)
+![Screenshot_37](https://user-images.githubusercontent.com/122814835/212756946-a882aeca-8ad6-4fc9-a14a-474718629e66.png)
+![Screenshot_38](https://user-images.githubusercontent.com/122814835/212756950-257f9aa7-2d08-4fed-802a-fbd17069ace7.png)
+![Screenshot_39](https://user-images.githubusercontent.com/122814835/212756954-14d1f46a-5f42-422b-b5c3-3e5c47dc64c5.png)
+![Screenshot_40](https://user-images.githubusercontent.com/122814835/212756959-4f9d4921-3117-4e4a-991f-b7ce75375be1.png)
+![Screenshot_41](https://user-images.githubusercontent.com/122814835/212756964-ed0838b7-76ef-4165-ac18-e511317f4970.png)
+![Screenshot_42](https://user-images.githubusercontent.com/122814835/212756967-7fbf065c-c231-47aa-aa7f-6c8a0d941237.png)
+![Screenshot_43](https://user-images.githubusercontent.com/122814835/212756969-b42103be-210c-4a79-a602-508038ff853d.png)
+![Screenshot_44](https://user-images.githubusercontent.com/122814835/212756970-0cacdd72-b57a-4462-905b-f1916d82f384.png)
+![Screenshot_45](https://user-images.githubusercontent.com/122814835/212756971-9e782e58-86ef-45a3-998e-ad7d83883578.png)
+![Screenshot_46](https://user-images.githubusercontent.com/122814835/212756973-b0e4ace9-cb67-45d6-b641-14c08ab4bfd9.png)
+![Screenshot_47](https://user-images.githubusercontent.com/122814835/212756974-04dbf426-62c8-4144-ad3a-b795040c6a60.png)
+![Screenshot_48](https://user-images.githubusercontent.com/122814835/212756976-4b929afe-fdd0-499b-99ab-4e196140718c.png)
+![Screenshot_49](https://user-images.githubusercontent.com/122814835/212756978-590cb667-d0d8-4a91-ad80-40c96387145f.png)
+![Screenshot_50](https://user-images.githubusercontent.com/122814835/212756979-2afca3c6-cf7e-4d83-bf3f-7ff05c1ccede.png)
+![Screenshot_51](https://user-images.githubusercontent.com/122814835/212756982-65abcec2-111f-402a-9f48-a21dadd110a2.png)
+![Screenshot_52](https://user-images.githubusercontent.com/122814835/212756983-469c8345-31bc-40e4-98c3-fec9c7a7a301.png)
+# Phone number
+![Screenshot_53](https://user-images.githubusercontent.com/122814835/212757159-fcb2bf26-b434-41e1-9c3c-02167f370d76.png)
+# Country
+![Screenshot_54](https://user-images.githubusercontent.com/122814835/212757414-e321ae15-4e6d-44fa-9081-94803bc425bd.png)
 
